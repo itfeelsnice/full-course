@@ -82,7 +82,7 @@ def function1():
     if request.method == "POST":
         email1 = request.form.get("input1")
         datetime1 = datetime.datetime.now()
-        if re.match(email_match, email1):
+        if re.match(email_match, email1.strip()):
             execute1.execute("INSERT INTO path1 (email1, datetime1) VALUES (%s, %s)", (email1, datetime1))
             connect1.commit()
             return render_template("html1.html", email1 = "THANK FOR SUPPORTING")

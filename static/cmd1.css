@@ -68,6 +68,11 @@ body{
     font-size: 1vmax;
     background-clip: text;
     color: transparent;
+    display: none;
+}
+
+.dis1{
+    display: block;
 }
 
 .links1:hover{
