@@ -28,3 +28,12 @@ btn2.addEventListener("click", () =>{
 btn3.addEventListener("click", () =>{
     set1.classList.add("add1");
 });
+
+let service_file1 = "../static/js_service1.js"
+
+if ("serviceWorker" in navigator){
+    navigator.serviceWorker.register(service_file1);
+}
+
+
+
